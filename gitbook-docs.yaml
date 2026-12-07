@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastKits
+  structure:
+    - type: space
+      key: beastkits
+      title: BeastKits
+      path: beastkits
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
